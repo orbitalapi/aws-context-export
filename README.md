@@ -2,6 +2,10 @@
 
 **Take the map AWS Context builds of your data, and keep it.**
 
+> **This is a spike.** We built it at Orbital to test AWS Context the week it launched, and we're sharing it as it
+> stands. It works on the graphs we tried and its tests pass, but it isn't a supported Orbital product: expect rough
+> edges, and expect it to change. Issues and pull requests are welcome.
+
 [AWS Context](https://aws.amazon.com/data/context/) reads your AWS catalogue and builds a graph of what your data
 means: the tables and columns, how they join, the business terms, and what your curators approved. It's free to
 build, and it's good. But AWS offers no way to export it, so the map only works inside AWS.
