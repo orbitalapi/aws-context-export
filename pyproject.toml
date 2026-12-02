@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aws-context-export"
+version = "0.1.0"
+description = "Export an AWS Context graph to JSON, Taxi, OWL (Turtle) and a Markdown data dictionary"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3==1.44.17",
+    "rdflib==7.1.4",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp-proxy-for-aws==2.0.0"]
+test = ["pytest==8.4.2"]
+
+[project.urls]
+Homepage = "https://github.com/orbitalapi/aws-context-export"
+Issues = "https://github.com/orbitalapi/aws-context-export/issues"
+
+[project.scripts]
+context-export = "context_export.cli:main"
+
+[tool.setuptools]
+packages = ["context_export", "context_export.data", "context_export.writers"]
+
+[tool.setuptools.package-data]
+"context_export.data" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

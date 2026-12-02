@@ -1,0 +1,7 @@
+.venv/
+.cache/
+.context-export-cache/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+out/

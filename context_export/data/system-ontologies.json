@@ -1,0 +1,2117 @@
+{
+ "_what": "Node and edge types in AWS Context system ontologies (data 2.2.13, enterprise, business-process), read with GetOntology on 2026-12-01. Public schema, no account data.",
+ "ontologies": {
+  "business-process": {
+   "edgeTypes": {
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ACCESSIBLE_VIA": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::AVAILABLE_AT": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CALLS_FLOW": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CLUSTERS_WITH": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::COMPOSES_WITH": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CONFLICTS_WITH": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CONSTRAINED_BY": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CONSUMES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW",
+      "@DATASET"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW",
+      "AWS::CONTEXT::API"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_STEP",
+      "@DATASET"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_STEP",
+      "AWS::CONTEXT::API"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CONTAINS_STEP": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::COVERS": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::GOVERNED_BY": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::GROUNDS": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::IMPLEMENTS": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::LATEST_VERSION": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::LEADS_TO": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OPERATES_ON": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OPPOSES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVIDENCE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVIDENCE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBJECTION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBJECTION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PREDECESSOR_VERSION": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW",
+      "AWS::CONTEXT::METRIC"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_STEP",
+      "AWS::CONTEXT::METRIC"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::REMEDIATES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ACTION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::VIOLATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ACTION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ISSUE"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::REQUIRES_SKILL": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::RESPONDS_TO": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ROUTED_TO": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SPECIALIZES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_TEMPLATE"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ISSUE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ISSUE"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::STEP_DEPENDS_ON": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SUCCEEDED_WITH": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SUPPORTS": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVIDENCE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVIDENCE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::TRIGGERS": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::USED_FOR": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::VIOLATES": [],
+    "AWS::CONTEXT::ANSWERED_BY": [],
+    "AWS::CONTEXT::APPLIES_TO": [
+     [
+      "@SKILL",
+      "*"
+     ]
+    ],
+    "AWS::CONTEXT::BROADER": [],
+    "AWS::CONTEXT::DEFINED_BY": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@CONCEPT"
+     ],
+     [
+      "AWS::CONTEXT::METRIC",
+      "AWS::CONTEXT::METRIC"
+     ],
+     [
+      "@CONCEPT",
+      "@CONCEPT"
+     ],
+     [
+      "@CONCEPT",
+      "AWS::CONTEXT::METRIC"
+     ]
+    ],
+    "AWS::CONTEXT::DERIVED_FROM": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@DATASET"
+     ]
+    ],
+    "AWS::CONTEXT::JOINS_TO": [
+     [
+      "@DATASET",
+      "@DATASET"
+     ]
+    ],
+    "AWS::CONTEXT::MAPS_TO": [],
+    "AWS::CONTEXT::RELATED_TO": [],
+    "AWS::CONTEXT::REQUIRES": [],
+    "AWS::CONTEXT::SAME_AS": [],
+    "AWS::CONTEXT::VALIDATES_TABLE": []
+   },
+   "nodeTypes": {
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ACTION": [
+     "actionType",
+     "assignee",
+     "createdAt",
+     "curationStatus",
+     "date",
+     "description",
+     "name",
+     "priority",
+     "sourceCertificationStatus",
+     "sourceContext",
+     "status",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ARGUMENT": [
+     "argumentId",
+     "claim",
+     "createdAt",
+     "curationStatus",
+     "positionId",
+     "qualifier",
+     "rebuttal",
+     "sourceCertificationStatus",
+     "updatedAt",
+     "warrant"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT": [
+     "authors",
+     "contentHash",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "documentId",
+     "kbId",
+     "name",
+     "receivedAt",
+     "sourceCertificationStatus",
+     "sourceModifiedAt",
+     "updatedAt",
+     "url",
+     "version",
+     "workType"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::EVIDENCE": [
+     "createdAt",
+     "curationStatus",
+     "date",
+     "description",
+     "evidenceId",
+     "evidenceType",
+     "name",
+     "relevance",
+     "source",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ISSUE": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "raisedAt",
+     "sourceCertificationStatus",
+     "status",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OBJECTION": [
+     "createdAt",
+     "curationStatus",
+     "decisionId",
+     "description",
+     "name",
+     "objectionId",
+     "raisedBy",
+     "rebuttal",
+     "sourceCertificationStatus",
+     "status",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::POSITION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "issueId",
+     "name",
+     "positionId",
+     "sourceCertificationStatus",
+     "status",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PROCEDURE": [
+     "author",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "executable",
+     "expectedOutput",
+     "name",
+     "prerequisites",
+     "sourceCertificationStatus",
+     "status",
+     "steps",
+     "updatedAt",
+     "validFrom",
+     "validUntil",
+     "version"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ROUTING_NODE": [
+     "accessPattern",
+     "coverageDescription",
+     "createdAt",
+     "curationStatus",
+     "exampleQueries",
+     "freshness",
+     "name",
+     "routingNodeType",
+     "sourceCertificationStatus",
+     "sourceId",
+     "sourceType",
+     "summary",
+     "updatedAt",
+     "whatYouFindHere"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::RULE": [
+     "actionOnViolation",
+     "appliesTo",
+     "condition",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "enforcementLevel",
+     "name",
+     "priority",
+     "ruleText",
+     "ruleTextSha256",
+     "ruleType",
+     "sourceCertificationStatus",
+     "sqlPattern",
+     "updatedAt",
+     "validUntil"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::VIOLATION": [
+     "createdAt",
+     "curationStatus",
+     "dateFound",
+     "description",
+     "detail",
+     "name",
+     "remediationStatus",
+     "ruleId",
+     "severity",
+     "sourceCertificationStatus",
+     "updatedAt",
+     "violationId",
+     "violator"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW": [
+     "concepts",
+     "createdAt",
+     "curationStatus",
+     "datasets",
+     "description",
+     "determinismLevel",
+     "dimensions",
+     "latencyTier",
+     "nodeCount",
+     "outputTypes",
+     "parameters",
+     "requiresSkills",
+     "requiresTools",
+     "sourceCertificationStatus",
+     "title",
+     "updatedAt",
+     "versionHash",
+     "workflowName"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_STEP": [
+     "createdAt",
+     "curationStatus",
+     "depth",
+     "deterministic",
+     "formula",
+     "label",
+     "outputType",
+     "sourceCertificationStatus",
+     "stepId",
+     "stepType",
+     "toolScope",
+     "updatedAt",
+     "workflowName"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::WORKFLOW_TEMPLATE": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "patternType",
+     "requiredPrimitives",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::API": [
+     "authRequired",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "endpoint",
+     "method",
+     "name",
+     "parameters",
+     "rateLimit",
+     "responseSchema",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::CONCEPT": [
+     "aliases",
+     "broader",
+     "canonicalName",
+     "conceptId",
+     "createdAt",
+     "curationStatus",
+     "definition",
+     "disambiguationRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::METRIC": [
+     "computation",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "dimensions",
+     "formula",
+     "keywords",
+     "metricId",
+     "name",
+     "ownerTeam",
+     "sourceCertificationStatus",
+     "unit",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::QUESTION": [
+     "createdAt",
+     "curationStatus",
+     "domain",
+     "pattern",
+     "requiresMetrics",
+     "requiresRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::RETRIEVAL_INSTRUCTION": [
+     "createdAt",
+     "curationStatus",
+     "retrievalInstructionId",
+     "retrievalInstructionText",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::SKILL": [
+     "authoredBy",
+     "createdAt",
+     "curationStatus",
+     "dependencies",
+     "description",
+     "name",
+     "provenance",
+     "skillId",
+     "sourceCertificationStatus",
+     "updatedAt",
+     "uri",
+     "verificationStatus",
+     "version",
+     "whenToUse"
+    ],
+    "AWS::CONTEXT::VALID_SQL": [
+     "createdAt",
+     "curationStatus",
+     "explanation",
+     "question",
+     "questionSha256",
+     "sourceCertificationStatus",
+     "sql",
+     "sqlSha256",
+     "updatedAt"
+    ]
+   }
+  },
+  "data": {
+   "edgeTypes": {
+    "AWS::CONTEXT::ADDITIVE_OVER": [
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::DIMENSION"
+     ]
+    ],
+    "AWS::CONTEXT::ANSWERED_BY": [],
+    "AWS::CONTEXT::APPLIES_TO": [
+     [
+      "@SKILL",
+      "*"
+     ],
+     [
+      "AWS::CONTEXT::REFERENCE_LINK",
+      "*"
+     ]
+    ],
+    "AWS::CONTEXT::BROADER": [],
+    "AWS::CONTEXT::COLUMN_DERIVED_FROM": [
+     [
+      "AWS::CONTEXT::COLUMN",
+      "AWS::CONTEXT::COLUMN"
+     ],
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::COLUMN"
+     ]
+    ],
+    "AWS::CONTEXT::CONFORMS_TO": [
+     [
+      "AWS::CONTEXT::STREAM",
+      "AWS::CONTEXT::RECORD_SCHEMA_VERSION"
+     ]
+    ],
+    "AWS::CONTEXT::CONSUMES": [
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::TABLE"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::LINEAGE_DATASET"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::MODEL_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::MODEL_ENVIRONMENT"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::ML_DATASET_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::EVALUATOR_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::STREAM"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::SEARCH_INDEX"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::STORAGE_LOCATION"
+     ]
+    ],
+    "AWS::CONTEXT::DECLARED_JOINS_TO": [
+     [
+      "AWS::CONTEXT::TABLE",
+      "AWS::CONTEXT::TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::DEFINED_BY": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@CONCEPT"
+     ],
+     [
+      "AWS::CONTEXT::METRIC",
+      "AWS::CONTEXT::METRIC"
+     ],
+     [
+      "@CONCEPT",
+      "@CONCEPT"
+     ],
+     [
+      "@CONCEPT",
+      "AWS::CONTEXT::METRIC"
+     ]
+    ],
+    "AWS::CONTEXT::DEFINED_IN_LOGICAL_TABLE": [
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE"
+     ],
+     [
+      "AWS::CONTEXT::DIMENSION",
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::DEFINED_ON": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::DERIVED_FROM": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@DATASET"
+     ],
+     [
+      "AWS::CONTEXT::METRIC",
+      "AWS::CONTEXT::COLUMN"
+     ]
+    ],
+    "AWS::CONTEXT::FROM_LOGICAL_TABLE": [
+     [
+      "AWS::CONTEXT::SEMANTIC_RELATIONSHIP",
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_ATTACHMENT": [
+     [
+      "AWS::CONTEXT::*",
+      "AWS::CONTEXT::METADATA_FORM_ATTACHMENT"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_COLUMN": [
+     [
+      "AWS::CONTEXT::TABLE",
+      "AWS::CONTEXT::COLUMN"
+     ],
+     [
+      "AWS::CONTEXT::LINEAGE_DATASET",
+      "AWS::CONTEXT::COLUMN"
+     ],
+     [
+      "AWS::CONTEXT::STREAM",
+      "AWS::CONTEXT::COLUMN"
+     ],
+     [
+      "AWS::CONTEXT::SEARCH_INDEX",
+      "AWS::CONTEXT::COLUMN"
+     ],
+     [
+      "AWS::CONTEXT::RECORD_SCHEMA_VERSION",
+      "AWS::CONTEXT::COLUMN"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_DIMENSION": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::DIMENSION"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_ENVIRONMENT": [
+     [
+      "AWS::CONTEXT::MODEL_VERSION",
+      "AWS::CONTEXT::MODEL_ENVIRONMENT"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_INSTANCE": [
+     [
+      "AWS::CONTEXT::METADATA_FORM_TYPE",
+      "AWS::CONTEXT::METADATA_FORM_ATTACHMENT"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_LOGICAL_TABLE": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_MEMBER": [
+     [
+      "AWS::CONTEXT::PLATFORM_INSTANCE",
+      "AWS::CONTEXT::PLATFORM_INSTANCE"
+     ],
+     [
+      "AWS::CONTEXT::SEARCH_INDEX",
+      "AWS::CONTEXT::SEARCH_INDEX"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_METRIC": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::SEMANTIC_METRIC"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_MODEL_GROUP": [
+     [
+      "AWS::CONTEXT::SCHEMA",
+      "AWS::CONTEXT::MODEL_GROUP"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_RECORD_SCHEMA": [
+     [
+      "AWS::CONTEXT::SCHEMA_REGISTRY",
+      "AWS::CONTEXT::RECORD_SCHEMA"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_SCHEMA": [
+     [
+      "AWS::CONTEXT::CATALOG",
+      "AWS::CONTEXT::SCHEMA"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_SEARCH_INDEX": [
+     [
+      "AWS::CONTEXT::PLATFORM_INSTANCE",
+      "AWS::CONTEXT::SEARCH_INDEX"
+     ],
+     [
+      "AWS::CONTEXT::STORAGE_LOCATION",
+      "AWS::CONTEXT::SEARCH_INDEX"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_SEMANTIC_PARAMETER": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::SEMANTIC_PARAMETER"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_SEMANTIC_RELATIONSHIP": [
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::SEMANTIC_RELATIONSHIP"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_SEMANTIC_VIEW": [
+     [
+      "AWS::CONTEXT::SCHEMA",
+      "AWS::CONTEXT::SEMANTIC_VIEW"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_STREAM": [
+     [
+      "AWS::CONTEXT::PLATFORM_INSTANCE",
+      "AWS::CONTEXT::STREAM"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_TABLE": [
+     [
+      "AWS::CONTEXT::SCHEMA",
+      "AWS::CONTEXT::TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_TERM": [
+     [
+      "AWS::CONTEXT::GLOSSARY",
+      "AWS::CONTEXT::GLOSSARY_TERM"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_VALUE": [
+     [
+      "AWS::CONTEXT::TAG",
+      "AWS::CONTEXT::TAG_VALUE"
+     ]
+    ],
+    "AWS::CONTEXT::HAS_VERSION": [
+     [
+      "AWS::CONTEXT::MODEL_GROUP",
+      "AWS::CONTEXT::MODEL_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::ML_DATASET",
+      "AWS::CONTEXT::ML_DATASET_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::EVALUATOR",
+      "AWS::CONTEXT::EVALUATOR_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::RECORD_SCHEMA",
+      "AWS::CONTEXT::RECORD_SCHEMA_VERSION"
+     ]
+    ],
+    "AWS::CONTEXT::HOSTED_ON": [
+     [
+      "AWS::CONTEXT::CATALOG",
+      "AWS::CONTEXT::PLATFORM_INSTANCE"
+     ]
+    ],
+    "AWS::CONTEXT::JOINS_TO": [
+     [
+      "@DATASET",
+      "@DATASET"
+     ]
+    ],
+    "AWS::CONTEXT::MAPS_TO": [],
+    "AWS::CONTEXT::NON_ADDITIVE_OVER": [
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::DIMENSION"
+     ]
+    ],
+    "AWS::CONTEXT::PRODUCES": [
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::TABLE"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::LINEAGE_DATASET"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::MODEL_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::MODEL_ENVIRONMENT"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::ML_DATASET_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::EVALUATOR_VERSION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::STREAM"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::SEARCH_INDEX"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::STORAGE_LOCATION"
+     ],
+     [
+      "AWS::CONTEXT::JOB",
+      "AWS::CONTEXT::PLATFORM_INSTANCE"
+     ]
+    ],
+    "AWS::CONTEXT::RELATED_TO": [],
+    "AWS::CONTEXT::REPRESENTS_TABLE": [
+     [
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE",
+      "AWS::CONTEXT::TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::REQUIRES": [],
+    "AWS::CONTEXT::SAME_AS": [],
+    "AWS::CONTEXT::SERVES": [
+     [
+      "AWS::CONTEXT::COMPUTE_ENDPOINT",
+      "AWS::CONTEXT::PLATFORM_INSTANCE"
+     ]
+    ],
+    "AWS::CONTEXT::STORED_IN": [
+     [
+      "AWS::CONTEXT::TABLE",
+      "AWS::CONTEXT::STORAGE_LOCATION"
+     ]
+    ],
+    "AWS::CONTEXT::TABLE_DERIVED_FROM": [
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::TAGGED_WITH": [
+     [
+      "AWS::CONTEXT::TABLE",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::COLUMN",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::SCHEMA",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::CATALOG",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::SEMANTIC_VIEW",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::PLATFORM_INSTANCE",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::MODEL_GROUP",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::MODEL_VERSION",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::MODEL_ENVIRONMENT",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::ML_DATASET",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::ML_DATASET_VERSION",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::EVALUATOR",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::EVALUATOR_VERSION",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::COMPUTE_ENDPOINT",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::STORAGE_LOCATION",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::SEARCH_INDEX",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::STREAM",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::SCHEMA_REGISTRY",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::RECORD_SCHEMA",
+      "AWS::CONTEXT::TAG_VALUE"
+     ],
+     [
+      "AWS::CONTEXT::*",
+      "AWS::CONTEXT::GLOSSARY_TERM"
+     ]
+    ],
+    "AWS::CONTEXT::TERM_RELATION": [
+     [
+      "AWS::CONTEXT::GLOSSARY_TERM",
+      "AWS::CONTEXT::GLOSSARY_TERM"
+     ]
+    ],
+    "AWS::CONTEXT::TO_LOGICAL_TABLE": [
+     [
+      "AWS::CONTEXT::SEMANTIC_RELATIONSHIP",
+      "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE"
+     ]
+    ],
+    "AWS::CONTEXT::USES_SEMANTIC_RELATIONSHIP": [
+     [
+      "AWS::CONTEXT::SEMANTIC_METRIC",
+      "AWS::CONTEXT::SEMANTIC_RELATIONSHIP"
+     ]
+    ],
+    "AWS::CONTEXT::VALIDATES_TABLE": []
+   },
+   "nodeTypes": {
+    "AWS::CONTEXT::API": [
+     "authRequired",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "endpoint",
+     "method",
+     "name",
+     "parameters",
+     "rateLimit",
+     "responseSchema",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::CATALOG": [
+     "catalogName",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::COLUMN": [
+     "columnName",
+     "createdAt",
+     "curationStatus",
+     "dataType",
+     "description",
+     "isNullable",
+     "isPartOfSortKey",
+     "isPartitionKey",
+     "isPrimaryKey",
+     "isRecordBody",
+     "isUniqueKey",
+     "name",
+     "ordinalPosition",
+     "privacyCategory",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "tableNodeId",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::COMPUTE_ENDPOINT": [
+     "caseFoldingMode",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "endpoint",
+     "endpointKind",
+     "engine",
+     "engineFamily",
+     "engineVersion",
+     "name",
+     "queryLanguages",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::CONCEPT": [
+     "aliases",
+     "broader",
+     "canonicalName",
+     "conceptId",
+     "createdAt",
+     "curationStatus",
+     "definition",
+     "disambiguationRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::DIMENSION": [
+     "createdAt",
+     "curationStatus",
+     "dataType",
+     "description",
+     "dimensionKind",
+     "expression",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "synonyms",
+     "updatedAt",
+     "vendor",
+     "visibility"
+    ],
+    "AWS::CONTEXT::EVALUATOR": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::EVALUATOR_VERSION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "displayName",
+     "evaluatorNodeId",
+     "evaluatorType",
+     "name",
+     "searchKeywords",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor",
+     "version"
+    ],
+    "AWS::CONTEXT::GLOSSARY": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::GLOSSARY_TERM": [
+     "createdAt",
+     "curationStatus",
+     "definition",
+     "description",
+     "glossaryNodeId",
+     "name",
+     "owner",
+     "publicationStatus",
+     "sourceCertificationStatus",
+     "sourceReferences",
+     "sourceVersion",
+     "synonyms",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::JOB": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "integration",
+     "jobType",
+     "latestEventTimestamp",
+     "latestRunEndTime",
+     "latestRunId",
+     "latestRunStatus",
+     "name",
+     "processingType",
+     "sourceCertificationStatus",
+     "sourceId",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::LINEAGE_DATASET": [
+     "accountId",
+     "alternateIdentifiers",
+     "computeIdentifier",
+     "createdAt",
+     "curationStatus",
+     "databaseName",
+     "datasetSubType",
+     "datasetType",
+     "description",
+     "latestEventTimestamp",
+     "name",
+     "objectName",
+     "platform",
+     "schemaName",
+     "sourceCertificationStatus",
+     "sourceId",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::METADATA_FORM_ATTACHMENT": [
+     "attachedToNodeId",
+     "attachmentName",
+     "contentJson",
+     "createdAt",
+     "curationStatus",
+     "formTypeId",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::METADATA_FORM_TYPE": [
+     "createdAt",
+     "curationStatus",
+     "formTypeId",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::METRIC": [
+     "computation",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "dimensions",
+     "formula",
+     "keywords",
+     "metricId",
+     "name",
+     "ownerTeam",
+     "sourceCertificationStatus",
+     "unit",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::ML_DATASET": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::ML_DATASET_VERSION": [
+     "createdAt",
+     "curationStatus",
+     "datasetFileFormat",
+     "datasetNodeId",
+     "datasetType",
+     "description",
+     "displayName",
+     "name",
+     "recordCount",
+     "searchKeywords",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "storageLocation",
+     "updatedAt",
+     "vendor",
+     "version"
+    ],
+    "AWS::CONTEXT::MODEL_ENVIRONMENT": [
+     "containerImages",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "framework",
+     "frameworkVersion",
+     "modelArtifactUris",
+     "modelVersionNodeIds",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::MODEL_GROUP": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::MODEL_VERSION": [
+     "baseModel",
+     "containerImages",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "framework",
+     "frameworkVersion",
+     "mlTask",
+     "modelArtifactUris",
+     "modelGroupNodeId",
+     "name",
+     "registrationState",
+     "sourceCertificationStatus",
+     "sourceUri",
+     "sourceVersion",
+     "updatedAt",
+     "vendor",
+     "version"
+    ],
+    "AWS::CONTEXT::PLATFORM_INSTANCE": [
+     "caseFoldingMode",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "engine",
+     "engineFamily",
+     "engineVersion",
+     "instanceKind",
+     "name",
+     "queryLanguages",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::QUESTION": [
+     "createdAt",
+     "curationStatus",
+     "domain",
+     "pattern",
+     "requiresMetrics",
+     "requiresRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::RECORD_SCHEMA": [
+     "compatibility",
+     "createdAt",
+     "curationStatus",
+     "dataFormat",
+     "description",
+     "latestVersionNumber",
+     "name",
+     "registryNodeId",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::RECORD_SCHEMA_VERSION": [
+     "createdAt",
+     "curationStatus",
+     "dataFormat",
+     "description",
+     "name",
+     "schemaNodeId",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor",
+     "versionId",
+     "versionNumber"
+    ],
+    "AWS::CONTEXT::REFERENCE_LINK": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "uri",
+     "vendor"
+    ],
+    "AWS::CONTEXT::RETRIEVAL_INSTRUCTION": [
+     "createdAt",
+     "curationStatus",
+     "retrievalInstructionId",
+     "retrievalInstructionText",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::SCHEMA": [
+     "catalogName",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "schemaName",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SCHEMA_REGISTRY": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SEARCH_INDEX": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "distanceMetric",
+     "indexKind",
+     "indexRole",
+     "instanceNodeId",
+     "name",
+     "owner",
+     "privacyCategory",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "storageLocationNodeId",
+     "updatedAt",
+     "vectorDataType",
+     "vectorDimensions",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SEMANTIC_LOGICAL_TABLE": [
+     "componentKey",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "keysJson",
+     "name",
+     "ordinalPosition",
+     "semanticViewNodeId",
+     "sourceCertificationStatus",
+     "sourceQuery",
+     "sourceTable",
+     "sourceVersion",
+     "synonyms",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SEMANTIC_METRIC": [
+     "additiveDimensions",
+     "createdAt",
+     "curationStatus",
+     "dataType",
+     "description",
+     "expression",
+     "name",
+     "nonAdditiveDimensions",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "synonyms",
+     "updatedAt",
+     "vendor",
+     "visibility",
+     "windowRulesJson"
+    ],
+    "AWS::CONTEXT::SEMANTIC_PARAMETER": [
+     "componentKey",
+     "createdAt",
+     "curationStatus",
+     "dataType",
+     "defaultValue",
+     "description",
+     "name",
+     "ordinalPosition",
+     "semanticViewNodeId",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SEMANTIC_RELATIONSHIP": [
+     "columnPairsJson",
+     "componentKey",
+     "condition",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "ordinalPosition",
+     "semanticViewNodeId",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::SEMANTIC_VIEW": [
+     "catalogName",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "filterExpression",
+     "name",
+     "osiYaml",
+     "owner",
+     "schemaName",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "synonyms",
+     "updatedAt",
+     "vendor",
+     "viewDefinition"
+    ],
+    "AWS::CONTEXT::SKILL": [
+     "authoredBy",
+     "createdAt",
+     "curationStatus",
+     "dependencies",
+     "description",
+     "name",
+     "provenance",
+     "skillId",
+     "sourceCertificationStatus",
+     "updatedAt",
+     "uri",
+     "verificationStatus",
+     "version",
+     "whenToUse"
+    ],
+    "AWS::CONTEXT::STORAGE_LOCATION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "locationKind",
+     "name",
+     "owner",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::STREAM": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "partitionCount",
+     "privacyCategory",
+     "retentionHours",
+     "serializationFormat",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "streamKind",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::TABLE": [
+     "catalogName",
+     "constraintsJson",
+     "createdAt",
+     "createdBy",
+     "curationStatus",
+     "dataFormat",
+     "description",
+     "glueConnectionContextIdentifier",
+     "name",
+     "owner",
+     "primaryKeyColumns",
+     "privacyCategory",
+     "schemaName",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "storageLocation",
+     "tableFormat",
+     "tableKind",
+     "tableName",
+     "updatedAt",
+     "updatedBy",
+     "vendor"
+    ],
+    "AWS::CONTEXT::TAG": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::TAG_VALUE": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "sourceCertificationStatus",
+     "sourceVersion",
+     "tagNodeId",
+     "tagValue",
+     "updatedAt",
+     "vendor"
+    ],
+    "AWS::CONTEXT::VALID_SQL": [
+     "createdAt",
+     "curationStatus",
+     "explanation",
+     "question",
+     "questionSha256",
+     "sourceCertificationStatus",
+     "sql",
+     "sqlSha256",
+     "updatedAt"
+    ]
+   }
+  },
+  "enterprise": {
+   "edgeTypes": {
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ABOUT": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT",
+      "*"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT",
+      "*"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::MESSAGE",
+      "*"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::AFFECTS": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ATTENDEE": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::AUTHOR": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::BLOCKED_BY": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::COMMUNICATED_IN": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::COMMUNICATED_WITH": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::DECIDED": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::DEPENDS_ON": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::EXPERT_IN": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "@CONCEPT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "@DATASET"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::HAS_OBSERVATION": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::HAS_OCCUPATION": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::IS_PART_OF": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATED_IN": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::MANAGES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::MEASURES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION",
+      "AWS::CONTEXT::METRIC"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION",
+      "@CONCEPT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::MEMBER_OF": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::MENTIONS": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT",
+      "*"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::MESSAGE",
+      "*"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZER": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OWNS": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "@DATASET"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::CONTEXT::API"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "@DATASET"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION",
+      "AWS::CONTEXT::API"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PARTICIPATES_IN": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::POSTED_IN": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PRECEDED_BY": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::RECIPIENT": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::MESSAGE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::MESSAGE",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::REPORTS_TO": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SENDER": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SUB_ORG_OF": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SUPERSEDES": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT"
+     ]
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::WORKS_FOR": [],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::WORKS_ON": [
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT"
+     ],
+     [
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON",
+      "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT"
+     ]
+    ],
+    "AWS::CONTEXT::ANSWERED_BY": [],
+    "AWS::CONTEXT::APPLIES_TO": [
+     [
+      "@SKILL",
+      "*"
+     ]
+    ],
+    "AWS::CONTEXT::BROADER": [],
+    "AWS::CONTEXT::DEFINED_BY": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@CONCEPT"
+     ],
+     [
+      "AWS::CONTEXT::METRIC",
+      "AWS::CONTEXT::METRIC"
+     ],
+     [
+      "@CONCEPT",
+      "@CONCEPT"
+     ],
+     [
+      "@CONCEPT",
+      "AWS::CONTEXT::METRIC"
+     ]
+    ],
+    "AWS::CONTEXT::DERIVED_FROM": [
+     [
+      "AWS::CONTEXT::METRIC",
+      "@DATASET"
+     ]
+    ],
+    "AWS::CONTEXT::JOINS_TO": [
+     [
+      "@DATASET",
+      "@DATASET"
+     ]
+    ],
+    "AWS::CONTEXT::MAPS_TO": [],
+    "AWS::CONTEXT::RELATED_TO": [],
+    "AWS::CONTEXT::REQUIRES": [],
+    "AWS::CONTEXT::SAME_AS": [],
+    "AWS::CONTEXT::VALIDATES_TABLE": []
+   },
+   "nodeTypes": {
+    "AWS::BEDROCK_KNOWLEDGE_BASE::CHANNEL": [
+     "channelId",
+     "channelType",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "platform",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::DECISION": [
+     "alternatives",
+     "createdAt",
+     "curationStatus",
+     "decidedAt",
+     "decidedBy",
+     "decisionId",
+     "description",
+     "name",
+     "rationale",
+     "sourceCertificationStatus",
+     "status",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::DOCUMENT": [
+     "authors",
+     "contentHash",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "documentId",
+     "kbId",
+     "name",
+     "receivedAt",
+     "sourceCertificationStatus",
+     "sourceModifiedAt",
+     "updatedAt",
+     "url",
+     "version",
+     "workType"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::EVENT": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "endTime",
+     "eventId",
+     "eventType",
+     "location",
+     "name",
+     "outcome",
+     "participants",
+     "recurrence",
+     "recurring",
+     "severity",
+     "severityLabel",
+     "sourceCertificationStatus",
+     "startTime",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::LOCATION": [
+     "country",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "locationId",
+     "locationType",
+     "name",
+     "region",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::MESSAGE": [
+     "body",
+     "channelId",
+     "createdAt",
+     "curationStatus",
+     "messageId",
+     "messageType",
+     "sentAt",
+     "sourceCertificationStatus",
+     "subject",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OBSERVATION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "metricType",
+     "name",
+     "observationId",
+     "observedAt",
+     "sourceCertificationStatus",
+     "statedValue",
+     "subject",
+     "trend",
+     "unit",
+     "updatedAt",
+     "value"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::OCCUPATION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "occupationId",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::ORGANIZATION": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "foundingDate",
+     "location",
+     "name",
+     "orgId",
+     "orgType",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PERSON": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "email",
+     "expertiseAreas",
+     "lastActiveAt",
+     "login",
+     "name",
+     "personId",
+     "role",
+     "sourceCertificationStatus",
+     "team",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PRODUCT": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "productId",
+     "productType",
+     "sourceCertificationStatus",
+     "status",
+     "updatedAt",
+     "version"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::PROJECT": [
+     "createdAt",
+     "curationStatus",
+     "description",
+     "name",
+     "owner",
+     "priority",
+     "projectId",
+     "projectType",
+     "sourceCertificationStatus",
+     "startDate",
+     "status",
+     "targetDate",
+     "updatedAt"
+    ],
+    "AWS::BEDROCK_KNOWLEDGE_BASE::SERVICE": [
+     "createdAt",
+     "curationStatus",
+     "datastore",
+     "description",
+     "endpoint",
+     "name",
+     "operationalStatus",
+     "owner",
+     "region",
+     "runtimeStack",
+     "serviceId",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::API": [
+     "authRequired",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "endpoint",
+     "method",
+     "name",
+     "parameters",
+     "rateLimit",
+     "responseSchema",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::CONCEPT": [
+     "aliases",
+     "broader",
+     "canonicalName",
+     "conceptId",
+     "createdAt",
+     "curationStatus",
+     "definition",
+     "disambiguationRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::METRIC": [
+     "computation",
+     "createdAt",
+     "curationStatus",
+     "description",
+     "dimensions",
+     "formula",
+     "keywords",
+     "metricId",
+     "name",
+     "ownerTeam",
+     "sourceCertificationStatus",
+     "unit",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::QUESTION": [
+     "createdAt",
+     "curationStatus",
+     "domain",
+     "pattern",
+     "requiresMetrics",
+     "requiresRules",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::RETRIEVAL_INSTRUCTION": [
+     "createdAt",
+     "curationStatus",
+     "retrievalInstructionId",
+     "retrievalInstructionText",
+     "sourceCertificationStatus",
+     "updatedAt"
+    ],
+    "AWS::CONTEXT::SKILL": [
+     "authoredBy",
+     "createdAt",
+     "curationStatus",
+     "dependencies",
+     "description",
+     "name",
+     "provenance",
+     "skillId",
+     "sourceCertificationStatus",
+     "updatedAt",
+     "uri",
+     "verificationStatus",
+     "version",
+     "whenToUse"
+    ],
+    "AWS::CONTEXT::VALID_SQL": [
+     "createdAt",
+     "curationStatus",
+     "explanation",
+     "question",
+     "questionSha256",
+     "sourceCertificationStatus",
+     "sql",
+     "sqlSha256",
+     "updatedAt"
+    ]
+   }
+  }
+ }
+}
